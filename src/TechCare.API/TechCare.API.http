@@ -1,0 +1,6 @@
+@TechCare.API_HostAddress = http://localhost:5237
+
+GET {{TechCare.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

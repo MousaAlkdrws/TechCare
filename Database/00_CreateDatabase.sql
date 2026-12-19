@@ -1,0 +1,11 @@
+
+
+CREATE DATABASE TechCare;
+
+GO
+
+CREATE SCHEMA TechCare;
+
+GO
+
+CREATE SCHEMA Inventory;
