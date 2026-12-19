@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TechCare.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5104d515b76e6d4f49b33193a2b8532136bff5c9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f740b2f2996c11a78254ae8fd12742b9374a645")]
 [assembly: System.Reflection.AssemblyProductAttribute("TechCare.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TechCare.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

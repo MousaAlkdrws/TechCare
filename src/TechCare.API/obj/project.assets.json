@@ -113,6 +113,43 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
+      },
+      "TechCare.BLL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "TechCare.DAL": "1.0.0",
+          "TechCare.DTO": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/TechCare.BLL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TechCare.BLL.dll": {}
+        }
+      },
+      "TechCare.DAL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "TechCare.DTO": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/TechCare.DAL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TechCare.DAL.dll": {}
+        }
+      },
+      "TechCare.DTO/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/TechCare.DTO.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TechCare.DTO.dll": {}
+        }
       }
     }
   },
@@ -489,12 +526,29 @@
         "swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
+    },
+    "TechCare.BLL/1.0.0": {
+      "type": "project",
+      "path": "../TechCare.BLL/TechCare.BLL.csproj",
+      "msbuildProject": "../TechCare.BLL/TechCare.BLL.csproj"
+    },
+    "TechCare.DAL/1.0.0": {
+      "type": "project",
+      "path": "../TechCare.DAL/TechCare.DAL.csproj",
+      "msbuildProject": "../TechCare.DAL/TechCare.DAL.csproj"
+    },
+    "TechCare.DTO/1.0.0": {
+      "type": "project",
+      "path": "../TechCare.DTO/TechCare.DTO.csproj",
+      "msbuildProject": "../TechCare.DTO/TechCare.DTO.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
       "Microsoft.AspNetCore.OpenApi >= 10.0.15",
-      "Swashbuckle.AspNetCore >= 10.3.1"
+      "Swashbuckle.AspNetCore >= 10.3.1",
+      "TechCare.BLL >= 1.0.0",
+      "TechCare.DTO >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -522,7 +576,14 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj": {
+              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj"
+            },
+            "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
+              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

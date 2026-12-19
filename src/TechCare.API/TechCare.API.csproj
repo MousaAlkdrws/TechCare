@@ -11,4 +11,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\TechCare.BLL\TechCare.BLL.csproj" />
+    <ProjectReference Include="..\TechCare.DTO\TechCare.DTO.csproj" />
+  </ItemGroup>
+
 </Project>

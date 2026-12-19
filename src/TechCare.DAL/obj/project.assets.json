@@ -1,11 +1,30 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "TechCare.DTO/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/TechCare.DTO.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TechCare.DTO.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "TechCare.DTO/1.0.0": {
+      "type": "project",
+      "path": "../TechCare.DTO/TechCare.DTO.csproj",
+      "msbuildProject": "../TechCare.DTO/TechCare.DTO.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "TechCare.DTO >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "/home/darkf/.nuget/packages/": {}
@@ -13,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/TechCare.DAL/TechCare.DAL.csproj",
+      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj",
       "projectName": "TechCare.DAL",
-      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/TechCare.DAL/TechCare.DAL.csproj",
+      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj",
       "packagesPath": "/home/darkf/.nuget/packages/",
-      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/TechCare.DAL/obj/",
+      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/darkf/.nuget/NuGet/NuGet.Config"
@@ -32,7 +51,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
+              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
