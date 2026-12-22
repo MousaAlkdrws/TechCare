@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sV0O+Msfrok=",
+  "dgSpecHash": "KuLz1wC7BoA=",
   "success": true,
-  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj",
+  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

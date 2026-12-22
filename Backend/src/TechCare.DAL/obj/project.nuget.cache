@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "sGEswBe4JmA=",
+  "dgSpecHash": "MxUip8GbzFo=",
   "success": true,
-  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj",
+  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

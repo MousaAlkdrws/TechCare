@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TechCare.DTO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b05478743ed6d975a4965fce8bb6f60098f503e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+65231345c18fb2d695987bb6bfb9614d501db7d0")]
 [assembly: System.Reflection.AssemblyProductAttribute("TechCare.DTO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TechCare.DTO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj",
+      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj",
       "projectName": "TechCare.DTO",
-      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj",
+      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj",
       "packagesPath": "/home/darkf/.nuget/packages/",
-      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/obj/",
+      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/darkf/.nuget/NuGet/NuGet.Config"

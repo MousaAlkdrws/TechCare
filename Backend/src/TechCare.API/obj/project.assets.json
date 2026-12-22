@@ -557,11 +557,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.API/TechCare.API.csproj",
+      "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.API/TechCare.API.csproj",
       "projectName": "TechCare.API",
-      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.API/TechCare.API.csproj",
+      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.API/TechCare.API.csproj",
       "packagesPath": "/home/darkf/.nuget/packages/",
-      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.API/obj/",
+      "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.API/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/darkf/.nuget/NuGet/NuGet.Config"
@@ -577,11 +577,11 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj": {
-              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj"
+            "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj": {
+              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj"
             },
-            "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
-              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj"
+            "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
+              "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
             }
           }
         }

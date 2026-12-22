@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj": {}
+    "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj": {}
   },
   "projects": {
-    "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj": {
+    "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj",
+        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj",
         "projectName": "TechCare.BLL",
-        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/TechCare.BLL.csproj",
+        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj",
         "packagesPath": "/home/darkf/.nuget/packages/",
-        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.BLL/obj/",
+        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/darkf/.nuget/NuGet/NuGet.Config"
@@ -27,11 +27,11 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj": {
-                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj"
+              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj": {
+                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj"
               },
-              "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
-                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj"
+              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
+                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
               }
             }
           }
@@ -346,14 +346,14 @@
         }
       }
     },
-    "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj": {
+    "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj",
+        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
         "projectName": "TechCare.DAL",
-        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/TechCare.DAL.csproj",
+        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
         "packagesPath": "/home/darkf/.nuget/packages/",
-        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DAL/obj/",
+        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/darkf/.nuget/NuGet/NuGet.Config"
@@ -369,8 +369,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
-                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj"
+              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
+                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
               }
             }
           }
@@ -685,14 +685,14 @@
         }
       }
     },
-    "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj": {
+    "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj",
+        "projectUniqueName": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj",
         "projectName": "TechCare.DTO",
-        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/TechCare.DTO.csproj",
+        "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj",
         "packagesPath": "/home/darkf/.nuget/packages/",
-        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.DTO/obj/",
+        "outputPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/darkf/.nuget/NuGet/NuGet.Config"

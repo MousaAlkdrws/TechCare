@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "QRR0/rRyf1I=",
+  "dgSpecHash": "FmLeDyMKfv8=",
   "success": true,
-  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/src/TechCare.API/TechCare.API.csproj",
+  "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.API/TechCare.API.csproj",
   "expectedPackageFiles": [
     "/home/darkf/.nuget/packages/microsoft.aspnetcore.openapi/10.0.15/microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
     "/home/darkf/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
