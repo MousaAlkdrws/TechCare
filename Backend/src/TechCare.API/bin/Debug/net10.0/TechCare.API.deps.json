@@ -9,7 +9,9 @@
       "TechCare.API/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "10.0.15",
-          "Swashbuckle.AspNetCore": "10.3.1"
+          "Swashbuckle.AspNetCore": "10.3.1",
+          "TechCare.BLL": "1.0.0",
+          "TechCare.DTO": "1.0.0"
         },
         "runtime": {
           "TechCare.API.dll": {}
@@ -70,6 +72,37 @@
             "fileVersion": "10.3.1.3201"
           }
         }
+      },
+      "TechCare.BLL/1.0.0": {
+        "dependencies": {
+          "TechCare.DAL": "1.0.0",
+          "TechCare.DTO": "1.0.0"
+        },
+        "runtime": {
+          "TechCare.BLL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "TechCare.DAL/1.0.0": {
+        "dependencies": {
+          "TechCare.DTO": "1.0.0"
+        },
+        "runtime": {
+          "TechCare.DAL.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "TechCare.DTO/1.0.0": {
+        "runtime": {
+          "TechCare.DTO.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -120,6 +153,21 @@
       "sha512": "sha512-kXuMIVJBDD6qMwG78VUrKy4x5Ke98HU0Q023Sf2iSBO/x45c5BuByYPAExIs9UeVsjdGGgvLWU5jK8l6MO2Z0Q==",
       "path": "swashbuckle.aspnetcore.swaggerui/10.3.1",
       "hashPath": "swashbuckle.aspnetcore.swaggerui.10.3.1.nupkg.sha512"
+    },
+    "TechCare.BLL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TechCare.DAL/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TechCare.DTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

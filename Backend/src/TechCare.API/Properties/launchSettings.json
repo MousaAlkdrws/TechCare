@@ -3,8 +3,9 @@
   "profiles": {
     "http": {
       "commandName": "Project",
-      "dotnetRunMessages": true,
-      "launchBrowser": false,
+      "dotnetRunMessages": false,
+      "launchBrowser": true,
+      "launchUrl" : "Swagger",
       "applicationUrl": "http://localhost:5237",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development"
