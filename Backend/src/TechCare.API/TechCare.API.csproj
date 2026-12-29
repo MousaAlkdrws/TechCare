@@ -8,12 +8,14 @@
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.15" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.0-rc.3.26522.148" />
     <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.1" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\TechCare.BLL\TechCare.BLL.csproj" />
     <ProjectReference Include="..\TechCare.DTO\TechCare.DTO.csproj" />
+    <ProjectReference Include="..\TechCare.DAL\TechCare.DAL.csproj" />
   </ItemGroup>
 
 </Project>

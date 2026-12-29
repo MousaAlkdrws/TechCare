@@ -1,6 +1,5 @@
 using TechCare.BLL;
 using TechCare.DAL;
-
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.

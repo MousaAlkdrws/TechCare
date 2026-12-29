@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TechCare.DAL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56389340e43939ead4a8132cea50fe257c1b149e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d29c0dccdf28a5a331db424c3e60794c136715e2")]
 [assembly: System.Reflection.AssemblyProductAttribute("TechCare.DAL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TechCare.DAL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -30,6 +30,9 @@
               "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj": {
                 "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj"
               },
+              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj": {
+                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj"
+              },
               "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
                 "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
               }
@@ -56,6 +59,10 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.15, )"
+            },
+            "Microsoft.Bcl.Cryptography": {
+              "target": "Package",
+              "version": "[11.0.0-rc.3.26522.148, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
@@ -522,9 +529,6 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj": {
-                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj"
-              },
               "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
                 "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
               }
@@ -547,6 +551,16 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.Bcl.Cryptography": {
+              "target": "Package",
+              "version": "[11.0.0-rc.3.26522.148, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -864,6 +878,9 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
+              "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj": {
+                "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.BLL/TechCare.BLL.csproj"
+              },
               "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj": {
                 "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DTO/TechCare.DTO.csproj"
               }
@@ -886,6 +903,24 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.Bcl.Cryptography": {
+              "target": "Package",
+              "version": "[11.0.0-rc.3.26522.148, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[10.0.16, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

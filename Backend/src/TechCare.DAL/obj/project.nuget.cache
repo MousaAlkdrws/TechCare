@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "huFDVsvGnr8=",
+  "dgSpecHash": "Rkr5CwpgqX8=",
   "success": true,
   "projectFilePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
   "expectedPackageFiles": [
-    "/home/darkf/.nuget/packages/microsoft.bcl.cryptography/10.0.15/microsoft.bcl.cryptography.10.0.15.nupkg.sha512",
+    "/home/darkf/.nuget/packages/microsoft.bcl.cryptography/11.0.0-rc.3.26522.148/microsoft.bcl.cryptography.11.0.0-rc.3.26522.148.nupkg.sha512",
     "/home/darkf/.nuget/packages/microsoft.data.sqlclient/8.0.0/microsoft.data.sqlclient.8.0.0.nupkg.sha512",
     "/home/darkf/.nuget/packages/microsoft.data.sqlclient.extensions.abstractions/8.0.0/microsoft.data.sqlclient.extensions.abstractions.8.0.0.nupkg.sha512",
     "/home/darkf/.nuget/packages/microsoft.data.sqlclient.internal.logging/8.0.0/microsoft.data.sqlclient.internal.logging.8.0.0.nupkg.sha512",
@@ -23,18 +23,5 @@
     "/home/darkf/.nuget/packages/system.security.cryptography.protecteddata/10.0.15/system.security.cryptography.protecteddata.10.0.15.nupkg.sha512",
     "/home/darkf/.nuget/packages/system.threading.ratelimiting/10.0.15/system.threading.ratelimiting.10.0.15.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "message": "Package 'Microsoft.Bcl.Cryptography' 10.0.15 has a known high severity vulnerability, https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
-      "projectPath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
-      "warningLevel": 1,
-      "filePath": "/home/darkf/Projects/Personal/DeviceFix/TechCare/Backend/src/TechCare.DAL/TechCare.DAL.csproj",
-      "libraryId": "Microsoft.Bcl.Cryptography",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  "logs": []
 }
