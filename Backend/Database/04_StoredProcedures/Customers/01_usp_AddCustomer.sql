@@ -126,7 +126,6 @@ BEGIN
 
      SELECT                --- Put the select statement the last thing
     C.CustomerID,
-    C.PersonID,
     C.CreatedAt,
     C.IsActive,
     P.FirstName,

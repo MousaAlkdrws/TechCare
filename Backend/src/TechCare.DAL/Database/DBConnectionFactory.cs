@@ -15,7 +15,7 @@ public class DBConnectionFactory
             throw new ArgumentException("Connection string is null", _connectionString);
     }
 
-    public SqlConnection GetConnection()
+    public SqlConnection CreateConnection()
     {
         return new SqlConnection(_connectionString);
     }

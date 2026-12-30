@@ -20,7 +20,8 @@ BEGIN
         C.IsActive,
         P.FirstName,
         P.LastName,
-        P.Phone
+        P.Phone,
+        (SELECT COUNT(D.DeviceID) FROM TechCare.Devices AS D WHERE C.CustomerID = D.CustomerID) AS DevicesCount
     FROM TechCare.Customers AS C
     INNER JOIN TechCare.People AS P
         ON C.PersonID = P.PersonID

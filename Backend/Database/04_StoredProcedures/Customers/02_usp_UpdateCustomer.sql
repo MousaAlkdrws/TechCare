@@ -114,7 +114,7 @@ BEGIN
     -- Return
 
     SELECT c.CustomerID,
-           c.PersonID,
+           c.IsActive,
            c.CreatedAt,
            p.FirstName,
            p.LastName,

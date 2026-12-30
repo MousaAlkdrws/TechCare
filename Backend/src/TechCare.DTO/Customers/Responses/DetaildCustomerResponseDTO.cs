@@ -1,15 +1,15 @@
 namespace TechCare.DTO.Customers.Responses;
 
-public record CustomerDetailsResponseDTO(
+public record DetaildCustomerResponseDTO(
     
     int CustomerID,
     string FirstName,
     string LastName,
     string Phone,
-    bool IsActive,
     char Gender,
-    DateOnly CreatedAt,
-    string Email,
-    string Address
+    bool IsActive,
+    string? Email,
+    string? Address,
+    DateOnly CreatedAt
     
 );

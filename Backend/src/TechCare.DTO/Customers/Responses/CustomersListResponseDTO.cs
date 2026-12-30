@@ -8,6 +8,7 @@ public record CustomerListResponseDTO(
     string FirstName,
     string LastName,
     string Phone,
+    int DevicesCount,
     bool IsActive,
     DateOnly CreatedAt
 )
