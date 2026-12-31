@@ -12,7 +12,6 @@ public record CustomerListResponseDTO(
     bool IsActive,
     DateOnly CreatedAt
 )
-
 {
     public readonly string FullName = (FirstName + LastName).Trim();
 };

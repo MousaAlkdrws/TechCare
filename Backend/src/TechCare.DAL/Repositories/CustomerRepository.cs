@@ -196,4 +196,141 @@ public class CustomerRepository : ICustomerRepository
 
         return null;
     }
+
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(int customerID)
+    {
+        await using var connection = _connectionFactory.CreateConnection();
+
+        await using var command = new SqlCommand()
+        {
+            CommandText = "TechCare.usp_FindCustomerByID",
+            CommandType = CommandType.StoredProcedure,
+            Connection = connection
+        };
+
+        command.Parameters.Add("@CustomerID", SqlDbType.Int).Value = customerID;
+        
+        await connection.OpenAsync();
+        
+        await using SqlDataReader reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            var firstNameIndex = reader.GetOrdinal("FirstName");
+            var lastNameIndex = reader.GetOrdinal("LastName");
+            var phoneIndex = reader.GetOrdinal("Phone");
+            var genderIndex = reader.GetOrdinal("Gender");
+            var isActiveIndex = reader.GetOrdinal("IsActive");
+            var emailIndex = reader.GetOrdinal("Email");
+            var addressIndex = reader.GetOrdinal("Address");
+            var createdAtIndex = reader.GetOrdinal("CreatedAt");
+
+            return new DetaildCustomerResponseDTO
+                (
+                    CustomerID: customerID,
+                    FirstName: reader.GetString(firstNameIndex),
+                    LastName: reader.GetString(lastNameIndex),
+                    Phone: reader.GetString(phoneIndex),
+                    Gender: reader.GetString(genderIndex)[0],
+                    IsActive: reader.GetBoolean(isActiveIndex),
+                    Email: reader.IsDBNull(emailIndex) ? "" : reader.GetString(emailIndex),
+                    Address: reader.IsDBNull(addressIndex) ? "" : reader.GetString(addressIndex),
+                    CreatedAt: DateOnly.FromDateTime(reader.GetDateTime(createdAtIndex))
+                );
+        }
+          
+        return null;
+    }
+    
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(string customerName)
+    {
+        await using var connection = _connectionFactory.CreateConnection();
+
+        await using var command = new SqlCommand()
+        {
+            CommandText = "TechCare.usp_FindCustomerByName",
+            CommandType = CommandType.StoredProcedure,
+            Connection = connection
+        };
+
+        command.Parameters.Add("@CustomerName", SqlDbType.NVarChar, 51).Value = customerName;
+        
+        await connection.OpenAsync();
+        
+        await using SqlDataReader reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            var customerIDIndex = reader.GetOrdinal("CustomerID");
+            var firstNameIndex = reader.GetOrdinal("FirstName");
+            var lastNameIndex = reader.GetOrdinal("LastName");
+            var phoneIndex = reader.GetOrdinal("Phone");
+            var genderIndex = reader.GetOrdinal("Gender");
+            var isActiveIndex = reader.GetOrdinal("IsActive");
+            var emailIndex = reader.GetOrdinal("Email");
+            var addressIndex = reader.GetOrdinal("Address");
+            var createdAtIndex = reader.GetOrdinal("CreatedAt");
+
+            return new DetaildCustomerResponseDTO
+                (
+                    CustomerID: reader.GetInt32(customerIDIndex),
+                    FirstName: reader.GetString(firstNameIndex),
+                    LastName: reader.GetString(lastNameIndex),
+                    Phone: reader.GetString(phoneIndex),
+                    Gender: reader.GetString(genderIndex)[0],
+                    IsActive: reader.GetBoolean(isActiveIndex),
+                    Email: reader.IsDBNull(emailIndex) ? "" : reader.GetString(emailIndex),
+                    Address: reader.IsDBNull(addressIndex) ? "" : reader.GetString(addressIndex),
+                    CreatedAt: DateOnly.FromDateTime(reader.GetDateTime(createdAtIndex))
+                );
+        }
+          
+        return null;
+    }
+    
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoByPhoneAsync(string customerPhone)
+    {
+        await using var connection = _connectionFactory.CreateConnection();
+
+        await using var command = new SqlCommand()
+        {
+            CommandText = "TechCare.usp_FindCustomerByPhone",
+            CommandType = CommandType.StoredProcedure,
+            Connection = connection
+        };
+
+        command.Parameters.Add("@CustomerPhone", SqlDbType.NVarChar, 51).Value = customerPhone;
+        
+        await connection.OpenAsync();
+        
+        await using SqlDataReader reader = await command.ExecuteReaderAsync();
+
+        if (await reader.ReadAsync())
+        {
+            var customerIDIndex = reader.GetOrdinal("CustomerID");
+            var firstNameIndex = reader.GetOrdinal("FirstName");
+            var lastNameIndex = reader.GetOrdinal("LastName");
+            var phoneIndex = reader.GetOrdinal("Phone");
+            var genderIndex = reader.GetOrdinal("Gender");
+            var isActiveIndex = reader.GetOrdinal("IsActive");
+            var emailIndex = reader.GetOrdinal("Email");
+            var addressIndex = reader.GetOrdinal("Address");
+            var createdAtIndex = reader.GetOrdinal("CreatedAt");
+
+            return new DetaildCustomerResponseDTO
+                (
+                    CustomerID: reader.GetInt32(customerIDIndex),
+                    FirstName: reader.GetString(firstNameIndex),
+                    LastName: reader.GetString(lastNameIndex),
+                    Phone: reader.GetString(phoneIndex),
+                    Gender: reader.GetString(genderIndex)[0],
+                    IsActive: reader.GetBoolean(isActiveIndex),
+                    Email: reader.IsDBNull(emailIndex) ? "" : reader.GetString(emailIndex),
+                    Address: reader.IsDBNull(addressIndex) ? "" : reader.GetString(addressIndex),
+                    CreatedAt: DateOnly.FromDateTime(reader.GetDateTime(createdAtIndex))
+                );
+        }
+          
+        return null;
+    }
 }

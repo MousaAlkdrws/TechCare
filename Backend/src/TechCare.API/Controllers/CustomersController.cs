@@ -31,6 +31,65 @@ namespace TechCare.API.Controllers
             return Ok(customersList);
         }
 
+
+        [HttpGet("{customerID:int}")]
+        [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
+        public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfo([FromRoute] int customerID)
+        {
+            if (customerID < 1 || customerID > int.MaxValue)
+                return BadRequest("Enter Valid Input");
+
+            var customerInfo = await _services.GetCustomerInfoAsync(customerID);
+
+            if (customerInfo is null)
+                return NotFound("Not Found");
+
+            return Ok(customerInfo);
+        }
+        
+        
+        
+                [HttpGet("ByName/{customerName}")]
+        [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
+        public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfo([FromRoute] string customerName)
+        {
+            if (string.IsNullOrWhiteSpace(customerName))
+                return BadRequest("Enter Valid Input");
+
+            var customerInfo = await _services.GetCustomerInfoAsync(customerName);
+
+            if (customerInfo is null)
+                return NotFound("Not Found");
+
+            return Ok(customerInfo);
+        }
+        
+        
+                        [HttpGet("ByPhone/{customerPhone}")]
+        [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
+        public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfoByPhone([FromRoute] string customerPhone)
+        {
+            if (string.IsNullOrWhiteSpace(customerPhone))
+                return BadRequest("Enter Valid Input");
+
+            var customerInfo = await _services.GetCustomerInfoByPhoneAsync(customerPhone);
+
+            if (customerInfo is null)
+                return NotFound("Not Found");
+
+            return Ok(customerInfo);
+        }
+        
+        
         [HttpPost]
         [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status201Created)]
         [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
@@ -67,6 +126,7 @@ namespace TechCare.API.Controllers
 
             return Ok(updatedCustomer);
         }
+        
 
     }
 }

@@ -33,7 +33,19 @@ public class CustomerServices : ICustomerService
         
         return await _repository.UpdateCustomerAsync(updatedCustomerInfo);
     }
+
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(int customerID)
+    {
+        return await _repository.GetCustomerInfoAsync(customerID);
+    }
     
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(string customerName)
+    {
+        return await _repository.GetCustomerInfoAsync(customerName);
+    }
     
-    
+    public async Task<DetaildCustomerResponseDTO?> GetCustomerInfoByPhoneAsync(string customerPhone)
+    {
+        return await _repository.GetCustomerInfoByPhoneAsync(customerPhone);
+    }
 }

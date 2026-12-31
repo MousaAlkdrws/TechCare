@@ -13,4 +13,10 @@ public interface ICustomerRepository
     Task<DetaildCustomerResponseDTO?> AddCustomerAsync(AddCustomerRequestDTO customerInfo);
     
     Task<DetaildCustomerResponseDTO?> UpdateCustomerAsync(UpdateCustomerRequestDTO updatedCustomerInfo);
+    
+    Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(int customerID);
+    
+    Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(string customerName);
+    Task<DetaildCustomerResponseDTO?> GetCustomerInfoByPhoneAsync(string customerPhone);
+    
 }
