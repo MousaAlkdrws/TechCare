@@ -1,25 +1,29 @@
 -- Deactivate Customer By ID
 
 CREATE OR ALTER PROCEDURE TechCare.usp_DeactivateCustomer
-
-                    @CustomerID INT
+    @CustomerID INT
 AS
 BEGIN
-
     SET NOCOUNT ON;
-    
-    IF @CustomerID IS NULL OR @CustomerID <= 0
-        THROW 50001, 'Customer id should be greater than 0', 1;
+    SET XACT_ABORT ON;
 
-    IF NOT EXISTS(SELECT 1 From TechCare.Customers WHERE CustomerID = @CustomerID AND IsActive = 1)
-        THROW 50002, 'Customer not found ', 1;
+    IF @CustomerID IS NULL OR @CustomerID <= 0
+        THROW 50001, 'Customer ID should be greater than 0.', 1;
+
+    IF NOT EXISTS (SELECT 1 FROM TechCare.Customers WHERE CustomerID = @CustomerID)
+        THROW 50002, 'Customer not found.', 1;
 
     UPDATE TechCare.Customers
     SET [IsActive] = 0
     WHERE CustomerID = @CustomerID
-    And [IsActive] = 1;
+      AND [IsActive] = 1;
 
-END
+    IF @@ROWCOUNT < 1
+        THROW 50003, 'Customer already deactivated.', 1;
+
+    RETURN @@ROWCOUNT;
+    
+END;
 
 
 

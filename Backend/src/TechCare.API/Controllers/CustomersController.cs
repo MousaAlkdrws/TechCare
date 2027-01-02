@@ -1,4 +1,3 @@
-using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
 using TechCare.BLL.Interfaces.Services;
 using TechCare.DTO.Common;
@@ -21,7 +20,7 @@ namespace TechCare.API.Controllers
         }
 
         [HttpGet]
-        [ProducesResponseType(typeof(CustomerListResponseDTO), StatusCodes.Status200OK)]
+        [ProducesResponseType(typeof(PagedResultDTO<CustomerListResponseDTO>), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
         public async Task<ActionResult<PagedResultDTO<CustomerListResponseDTO>>> GetCustomersListAsync(
           [FromQuery] PagedResultRequestDTO query
@@ -49,10 +48,9 @@ namespace TechCare.API.Controllers
 
             return Ok(customerInfo);
         }
-        
-        
-        
-                [HttpGet("ByName/{customerName}")]
+
+
+        [HttpGet("ByName/{customerName}")]
         [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
@@ -69,9 +67,9 @@ namespace TechCare.API.Controllers
 
             return Ok(customerInfo);
         }
-        
-        
-                        [HttpGet("ByPhone/{customerPhone}")]
+
+
+        [HttpGet("ByPhone/{customerPhone}")]
         [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status200OK)]
         [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
@@ -88,14 +86,14 @@ namespace TechCare.API.Controllers
 
             return Ok(customerInfo);
         }
-        
-        
+
+
         [HttpPost]
         [ProducesResponseType(typeof(DetaildCustomerResponseDTO), StatusCodes.Status201Created)]
         [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
         public async Task<ActionResult<DetaildCustomerResponseDTO>> AddCustomerAsync(
-            [FromBody] AddCustomerRequestDTO customerInfo)
+        [FromBody] AddCustomerRequestDTO customerInfo)
         {
             var createdCustomer = await _services.AddCustomerAsync(customerInfo);
 
@@ -108,8 +106,11 @@ namespace TechCare.API.Controllers
                 );
             }
 
-
-            return Ok(createdCustomer);
+            return CreatedAtAction(
+                nameof(GetCustomerInfo),
+                new { customerID = createdCustomer.CustomerID },
+                createdCustomer
+                );
         }
 
         [HttpPut]
@@ -126,7 +127,29 @@ namespace TechCare.API.Controllers
 
             return Ok(updatedCustomer);
         }
-        
 
+
+        [HttpPatch("DeActivate/{customerID:int}")]
+        [ProducesResponseType(StatusCodes.Status204NoContent)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
+        [ProducesResponseType(typeof(ValidationProblemDetails), StatusCodes.Status400BadRequest)]
+        [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
+        public async Task<IActionResult> DeActivateCustomer([FromRoute] int customerID)
+        {
+            if (customerID < 1)
+                return BadRequest(new ValidationProblemDetails(new Dictionary<string, string[]>
+                {
+                    [nameof(customerID)] = ["Customer ID must be greater than 0."]
+                }));
+
+            bool result = await _services.DeActivateCustomer(customerID);
+
+            if (!result)
+            {
+                return NotFound();
+            }
+
+            return NoContent();
+        }
     }
 }

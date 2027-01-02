@@ -13,7 +13,6 @@ BEGIN
         THROW 50001, 'CustomerID is not valid', 1;
 
     SELECT  C.CustomerID,
-            C.PersonID,
             C.CreatedAt,
             C.IsActive,
             P.FirstName,

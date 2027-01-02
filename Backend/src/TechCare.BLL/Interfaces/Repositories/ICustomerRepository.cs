@@ -18,5 +18,7 @@ public interface ICustomerRepository
     
     Task<DetaildCustomerResponseDTO?> GetCustomerInfoAsync(string customerName);
     Task<DetaildCustomerResponseDTO?> GetCustomerInfoByPhoneAsync(string customerPhone);
+
+    Task<bool> DeActivateCustomer(int customerID);
     
 }

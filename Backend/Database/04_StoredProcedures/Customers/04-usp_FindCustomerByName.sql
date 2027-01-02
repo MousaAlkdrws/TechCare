@@ -18,7 +18,6 @@ BEGIN
         THROW 50002, 'Customer name cannot exceed 100 char', 1;
 
     SELECT  C.CustomerID,
-            C.PersonID,
             C.CreatedAt,
             C.IsActive,
             P.FirstName,

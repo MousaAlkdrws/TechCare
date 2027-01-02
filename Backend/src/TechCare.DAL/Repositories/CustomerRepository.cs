@@ -1,4 +1,5 @@
 using System.Data;
+using System.Formats.Tar;
 using Microsoft.Data.SqlClient;
 using TechCare.BLL.Interfaces.Repositories;
 using TechCare.DAL.Database;
@@ -332,5 +333,31 @@ public class CustomerRepository : ICustomerRepository
         }
           
         return null;
+    }
+
+    public async Task<bool> DeActivateCustomer(int customerID)
+    {
+        await using var connection = _connectionFactory.CreateConnection();
+
+        await using var command = new SqlCommand()
+        {
+            CommandText = "TechCare.usp_DeactivateCustomer",
+            CommandType = CommandType.StoredProcedure,
+            Connection = connection
+        };
+
+        command.Parameters.Add("@CustomerID", SqlDbType.Int).Value = customerID;
+        var ReturnedValue = command.Parameters.Add("@ReturnValue", SqlDbType.Int);
+        
+        ReturnedValue.Direction = ParameterDirection.ReturnValue;
+
+        await connection.OpenAsync();
+
+        await command.ExecuteNonQueryAsync();
+
+        if (ReturnedValue.Value is not int rowsAffected)
+            return false;
+        
+        return true;
     }
 }

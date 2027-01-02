@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Mvc;
 using TechCare.BLL;
 using TechCare.DAL;
 var builder = WebApplication.CreateBuilder(args);
@@ -21,6 +22,9 @@ if (app.Environment.IsDevelopment())
         
     });
 }
+
+app.UseStatusCodePages();
+
 app.UseHttpsRedirection();
 
 app.UseAuthorization();

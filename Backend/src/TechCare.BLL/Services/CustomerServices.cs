@@ -48,4 +48,10 @@ public class CustomerServices : ICustomerService
     {
         return await _repository.GetCustomerInfoByPhoneAsync(customerPhone);
     }
+    
+    public Task<bool> DeActivateCustomer(int customerID)
+    {
+        return _repository.DeActivateCustomer(customerID);
+    }
+
 }
