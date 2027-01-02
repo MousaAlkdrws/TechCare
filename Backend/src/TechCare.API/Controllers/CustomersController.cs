@@ -38,13 +38,18 @@ namespace TechCare.API.Controllers
         [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status500InternalServerError)]
         public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfo([FromRoute] int customerID)
         {
-            if (customerID < 1 || customerID > int.MaxValue)
-                return BadRequest("Enter Valid Input");
+            if (customerID < 1)
+            {
+                ModelState.AddModelError(key: nameof(customerID), errorMessage: "Customer ID must be at least 1.");
+                return ValidationProblem(ModelState);
+            }
 
             var customerInfo = await _services.GetCustomerInfoAsync(customerID);
 
             if (customerInfo is null)
-                return NotFound("Not Found");
+                return Problem(statusCode: StatusCodes.Status404NotFound,
+                            title: "Customer not found");
+
 
             return Ok(customerInfo);
         }
@@ -58,12 +63,20 @@ namespace TechCare.API.Controllers
         public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfo([FromRoute] string customerName)
         {
             if (string.IsNullOrWhiteSpace(customerName))
-                return BadRequest("Enter Valid Input");
+            {
+                ModelState.AddModelError(key: nameof(customerName), errorMessage: "Name must contain value");
+                return ValidationProblem(modelStateDictionary: ModelState);
+            }
+
 
             var customerInfo = await _services.GetCustomerInfoAsync(customerName);
 
             if (customerInfo is null)
-                return NotFound("Not Found");
+                return Problem(
+                        statusCode: StatusCodes.Status404NotFound,
+                        title: "Customer not found",
+                        instance: HttpContext.Request.Path
+                );
 
             return Ok(customerInfo);
         }
@@ -77,12 +90,19 @@ namespace TechCare.API.Controllers
         public async Task<ActionResult<DetaildCustomerResponseDTO>> GetCustomerInfoByPhone([FromRoute] string customerPhone)
         {
             if (string.IsNullOrWhiteSpace(customerPhone))
-                return BadRequest("Enter Valid Input");
+            {
+                ModelState.AddModelError(key: nameof(customerPhone), errorMessage: "Phone number cannot be empty");
+                return ValidationProblem(ModelState);
+            }
 
             var customerInfo = await _services.GetCustomerInfoByPhoneAsync(customerPhone);
 
             if (customerInfo is null)
-                return NotFound("Not Found");
+                return Problem(
+                    statusCode: StatusCodes.Status404NotFound,
+                    title: "Custtomer not found",
+                    instance: HttpContext.Request.Path
+                );
 
             return Ok(customerInfo);
         }
@@ -123,7 +143,10 @@ namespace TechCare.API.Controllers
             var updatedCustomer = await _services.UpdateCustomerAsync(updatedCustomerInfo);
 
             if (updatedCustomer is null)
-                return NotFound("Not Found");
+                return Problem(
+                    statusCode: StatusCodes.Status404NotFound,
+                    title: "Customer not found"
+                );
 
             return Ok(updatedCustomer);
         }
@@ -146,7 +169,10 @@ namespace TechCare.API.Controllers
 
             if (!result)
             {
-                return NotFound();
+                return Problem(
+                    statusCode: StatusCodes.Status404NotFound,
+                    title: "Customer not found"
+                );
             }
 
             return NoContent();
